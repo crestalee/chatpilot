@@ -1,0 +1,101 @@
+{
+  "manifest_version": 3,
+  "name": "ChatPilot - AI Chat Outline & Clean Exporter",
+  "short_name": "ChatPilot",
+  "version": "1.1.3",
+  "description": "Floating outline & clean Markdown / PDF / Word export for mainstream AI chats (ChatGPT, Claude, Gemini, DeepSeek, Kimi, 豆包, 通义, and more).",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://chatgpt.com/*",
+    "https://claude.ai/*",
+    "https://gemini.google.com/*",
+    "https://www.perplexity.ai/*",
+    "https://perplexity.ai/*",
+    "https://copilot.microsoft.com/*",
+    "https://www.copilot.com/*",
+    "https://copilot.com/*",
+    "https://copilot.cloud.microsoft/*",
+    "https://grok.com/*",
+    "https://grok.x.com/*",
+    "https://x.com/i/grok*",
+    "https://poe.com/*",
+    "https://chat.mistral.ai/*",
+    "https://chat.deepseek.com/*",
+    "https://kimi.moonshot.cn/*",
+    "https://www.kimi.com/*",
+    "https://kimi.com/*",
+    "https://www.doubao.com/*",
+    "https://doubao.com/*",
+    "https://tongyi.aliyun.com/*",
+    "https://www.tongyi.com/*",
+    "https://tongyi.com/*",
+    "https://qianwen.aliyun.com/*",
+    "https://www.qianwen.com/*",
+    "https://qianwen.com/*",
+    "https://chatglm.cn/*",
+    "https://www.chatglm.cn/*",
+    "https://chat.zhipuai.cn/*",
+    "https://yuanbao.tencent.com/*",
+    "https://yiyan.baidu.com/*",
+    "https://wenxin.baidu.com/*",
+    "https://chat.baidu.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "ChatPilot",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://claude.ai/*",
+        "https://gemini.google.com/*",
+        "https://www.perplexity.ai/*",
+        "https://perplexity.ai/*",
+        "https://copilot.microsoft.com/*",
+        "https://www.copilot.com/*",
+        "https://copilot.com/*",
+        "https://copilot.cloud.microsoft/*",
+        "https://grok.com/*",
+        "https://grok.x.com/*",
+        "https://x.com/i/grok*",
+        "https://poe.com/*",
+        "https://chat.mistral.ai/*",
+        "https://chat.deepseek.com/*",
+        "https://kimi.moonshot.cn/*",
+        "https://www.kimi.com/*",
+        "https://kimi.com/*",
+        "https://www.doubao.com/*",
+        "https://doubao.com/*",
+        "https://tongyi.aliyun.com/*",
+        "https://www.tongyi.com/*",
+        "https://tongyi.com/*",
+        "https://qianwen.aliyun.com/*",
+        "https://www.qianwen.com/*",
+        "https://qianwen.com/*",
+        "https://chatglm.cn/*",
+        "https://www.chatglm.cn/*",
+        "https://chat.zhipuai.cn/*",
+        "https://yuanbao.tencent.com/*",
+        "https://yiyan.baidu.com/*",
+        "https://wenxin.baidu.com/*",
+        "https://chat.baidu.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

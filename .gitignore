@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.e2e-out/
+.DS_Store
+*.log
+.vite/
+
+# Chrome packaging artifacts / private keys — never commit
+*.pem
+*.crx
+*.zip
+.env
+.env.*
